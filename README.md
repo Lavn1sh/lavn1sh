@@ -1,16 +1,17 @@
-<img align="right" width="260" alt="Evangelion Unit-01" src="https://static.wikia.nocookie.net/evangelion/images/2/2c/Evangelion_Unit-01_front1.png/revision/latest?cb=20190520193846" />
+<!-- <img align="right" width="260" alt="Evangelion Unit-01" src="https://static.wikia.nocookie.net/evangelion/images/2/2c/Evangelion_Unit-01_front1.png/revision/latest?cb=20190520193846" /> -->
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=44&duration=3000&pause=200&color=FFFFFF&repeat=false&center=true&multiline=true&width=1300&height=200&lines=Hi%2C+I+am+Lavnish!;A+Backend+Engineer+building+production+grade+systems." alt="Typing SVG" width="60%"/></a>
-<pre>
-  💻 Backend Engineer • Software Developer
-  🛠️  Go • TypeScript • C/C++ • Distributed Systems • API Design
-  🐳 Docker • PostgreSQL • Linux • Open-source contributor
-  🎮 Reading books • Gaming • Music
-</pre>
-<img src="lavnish-card.svg" width="60%" alt="Alt Text" align="left" >
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=44&duration=3000&pause=200&color=FFFFFF&repeat=false&center=true&multiline=true&width=1400&height=250&lines=Hi%2C+I+am+Lavnish!;A+backend+and+AI+focused+engineer;building+production+grade+systems." alt="Typing SVG" width="60%"/></a>
 </div>
 
-<br clear="both">
+[![GitHub dashboard](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=lavn1sh&theme=ubuntu)](https://github-readme-insight-terminal-asci.vercel.app/)
+<div align="center">
+  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fflowscale&theme=gruvbox" alt="Github Repo" width="48%"></a>
+  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fcdfs-ton&theme=gruvbox" alt="Github Repo" width="48%"></a>
+</div>
+<div align="center">
+  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fcostwatcher&description_lines_count=1&theme=gruvbox" alt="Github Repo" width="48%"></a>
+  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2FmyShell&description_lines_count=1&theme=gruvbox" alt="Github Repo" width="48%"></a>
+</div>
 
 <div align="center">
     
