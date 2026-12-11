@@ -13,6 +13,8 @@
   <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2FmyShell&description_lines_count=1&theme=gruvbox" alt="Github Repo" width="48%"></a>
 </div>
 
+<br>
+
 <div align="center">
     
 <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2YwdGZ2cHB6NmQ5ZWNzYmY2cG02aHNnbHhpNWdxd2l6bTJob3VwayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fX2tHgGgfzMOD12DRo/giphy.gif" height="140" />
