@@ -3,14 +3,14 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=44&duration=3000&pause=200&color=FFFFFF&repeat=false&center=true&multiline=true&width=1400&height=250&lines=Hi%2C+I+am+Lavnish!;A+backend+and+AI+focused+engineer;building+production+grade+systems." alt="Typing SVG" width="60%"/></a>
 </div>
 
-[![GitHub dashboard](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=lavn1sh&theme=ubuntu)](https://github-readme-insight-terminal-asci.vercel.app/)
+[![GitHub dashboard](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=lavn1sh&theme=ubuntu)](https://github.com/lavn1sh)
 <div align="center">
-  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fflowscale&theme=gruvbox" alt="Github Repo" width="48%"></a>
-  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fcdfs-ton&theme=gruvbox" alt="Github Repo" width="48%"></a>
+  <a href="https://github.com/lavn1sh/flowscale"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fflowscale&theme=gruvbox" alt="flowscale" width="48%"></a>
+  <a href="https://github.com/lavn1sh/cdfs-ton"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fcdfs-ton&theme=gruvbox" alt="cdfs-ton" width="48%"></a>
 </div>
 <div align="center">
-  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fcostwatcher&description_lines_count=1&theme=gruvbox" alt="Github Repo" width="48%"></a>
-  <a href="https://github-stats-extended.vercel.app/"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2FmyShell&description_lines_count=1&theme=gruvbox" alt="Github Repo" width="48%"></a>
+  <a href="https://github.com/lavn1sh/costwatcher"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2Fcostwatcher&description_lines_count=1&theme=gruvbox" alt="costwatcher" width="48%"></a>
+  <a href="https://github.com/lavn1sh/myShell"/><img src="https://github-stats-extended.vercel.app/api/pin?username=Lavn1sh&repo=lavn1sh%2FmyShell&description_lines_count=1&theme=gruvbox" alt="lpsh" width="48%"></a>
 </div>
 
 <br>
